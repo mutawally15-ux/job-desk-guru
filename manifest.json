@@ -1,0 +1,2 @@
+{ "name": "Manajemen Job Desk Guru", "short_name": "Job Desk Guru", "description": "Job desk, poin, peringkat, dan insentif guru", "lang": "id", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#A0DCFD", "theme_color": "#A0DCFD",
+  "icons": [ { "src": "img/ikon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "img/ikon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "img/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ] }
